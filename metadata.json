@@ -1,0 +1,6 @@
+{
+  "name": "ATLAS",
+  "description": "Autonomous personal AI agent workspace for conversation orchestration, safe tool execution, task management, projects, and persistent memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
